@@ -8,6 +8,9 @@
     "start": "next start",
     "lint": "next lint"
   },
+  "resolutions": {
+    "@upstash/redis": "1.41.1"
+  },
   "dependencies": {
     "@ensdomains/thorin": "^0.6.44",
     "@rainbow-me/rainbowkit": "^1.1.1",
